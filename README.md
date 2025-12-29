@@ -1,1 +1,2 @@
-# git-practice1
+# GitHub Basics Practice
+Practicing GitHub daily workflow
